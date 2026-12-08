@@ -1,0 +1,16 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Ali"
+    },
+    {
+      "id": 2,
+      "name": "Zahra"
+    },
+    {
+      "id": 3,
+      "name": "Ahmad"
+    }
+  ]
+}
